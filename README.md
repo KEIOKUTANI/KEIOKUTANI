@@ -8,7 +8,7 @@ I joined DIGITALIFT as its first employee and stayed through its IPO. After nine
 
 DirectGTM turns a company announcement into a proposal a person can check. For example, a warehouse opening might be a reason to ask about onboarding. It doesn't tell us the company has a training problem. I want the person reviewing the draft to see exactly where that inference came from.
 
-[Try the offline demo](https://github.com/KEIOKUTANI/directgtm-demo) · [See the review screen](https://github.com/KEIOKUTANI/directgtm-demo/blob/main/preview.png)
+[Try the live demo](https://keiokutani.github.io/directgtm-demo/) · [Download the offline demo](https://github.com/KEIOKUTANI/directgtm-demo) · [See the review screen](https://github.com/KEIOKUTANI/directgtm-demo/blob/main/preview.png)
 
 ## Work you can run
 
